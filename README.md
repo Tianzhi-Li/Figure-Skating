@@ -10,7 +10,7 @@ This repository contains the implementation of the following paper:
 > **Stochastic Constraint-Realization Integrator for Figure Skating**<br>
 > [Tianzhi Li](https://tianzhi-li.github.io/) and [Minghang Du]() and [Xiaodong He](https://scholar.google.com/citations?hl=zh-CN&user=7BWMTHIAAAAJ) and [Benliang Wang](https://5imcs.com/) and [François Gay-Balmaz](https://francoisgaybalmaz.github.io) and [Donghua Shi](https://scholar.google.com/citations?hl=zh-CN&user=szJq95oAAAAJ&view_op=list_works)<br>
 
-From **[The Chinese University of Hong Kong](https://www.cuhk.edu.hk/chinese/index.html)**, **[BIT](https://english.bit.edu.cn/)**, **[USTB](https://en.ustb.edu.cn/)**, **[JARI](http://www.jariauto.cn/Index/index.htm)**, **[NTU](https://www.ntu.edu.sg/)**
+From **[CUHK](https://www.cuhk.edu.hk/chinese/index.html)**, **[BIT](https://english.bit.edu.cn/)**, **[USTB](https://en.ustb.edu.cn/)**, **[JARI](http://www.jariauto.cn/Index/index.htm)**, **[NTU](https://www.ntu.edu.sg/)**
 
 
 
